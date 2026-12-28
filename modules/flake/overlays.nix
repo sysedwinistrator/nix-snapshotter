@@ -31,8 +31,6 @@
     nix-snapshotter = self.callPackage ../../package.nix {
       inherit (inputs) globset;
     };
-
-    k3s = super.k3s_1_34;
   };
 
   perSystem = { system, ... }: {
